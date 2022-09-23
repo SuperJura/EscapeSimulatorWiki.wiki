@@ -224,3 +224,5 @@ In the code, you can acces all the variables of any object. Here are the variabl
 * **bool targetRenderer**: Does this activator change the state of the objects renderers (visible or invisible)
 * **bool targetCollider**:  Does this activator change the state of the objects collider (active or inactive)
 
+test
+
