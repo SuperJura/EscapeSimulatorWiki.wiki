@@ -44,7 +44,7 @@ This variables are present in every call:
   * Time ([UnityEngine.Time](https://docs.unity3d.com/ScriptReference/Time.html))
   * Vector3 ([UnityEngine.Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html))
   * Vector2 ([UnityEngine.Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html))
-  * api ([LuaAPI](https://docs.google.com/document/d/1kD84ZW4cKyFMprHUVitEHuHJB3oWzFcwwUNRCKyManw/edit#heading=h.2gm7oxrmzjki))
+  * api ([LuaAPI](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#api-object))
 * Init
   * Called once at the start of the level
 
@@ -58,27 +58,27 @@ This variables are present in every call:
   * Called when the object becomes invisible using Activator object
 
 * SwitchStarted
-  * context ([Switch](https://docs.google.com/document/d/1kD84ZW4cKyFMprHUVitEHuHJB3oWzFcwwUNRCKyManw/edit#heading=h.e1yjkqr5v2yu))
+  * context ([Switch](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#api-object))
   * Holds a reference to a Switch that has started.
 
 * SwitchDone
-  * context ([Switch](https://docs.google.com/document/d/1kD84ZW4cKyFMprHUVitEHuHJB3oWzFcwwUNRCKyManw/edit#heading=h.e1yjkqr5v2yu))
+  * context ([Switch](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#api-object))
   * Holds a reference to a Switch that has finished.
 
 * Unlock
-  * context ([Lock](https://docs.google.com/document/d/1kD84ZW4cKyFMprHUVitEHuHJB3oWzFcwwUNRCKyManw/edit#heading=h.z14wtwydv5ux))
+  * context ([Lock](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#lock))
   * Holds a reference to a Lock that has been unlocked.
 
 * TriggerEnter
-  * context ([Trigger](https://docs.google.com/document/d/1kD84ZW4cKyFMprHUVitEHuHJB3oWzFcwwUNRCKyManw/edit#heading=h.3xu4qtt1675v))
+  * context ([Trigger](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#trigger))
   * Holds a reference to a Trigger that has been triggered.
 
 * TriggerExit
-  * context ([Trigger](https://docs.google.com/document/d/1kD84ZW4cKyFMprHUVitEHuHJB3oWzFcwwUNRCKyManw/edit#heading=h.3xu4qtt1675v))
+  * context ([Trigger](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#trigger))
   * Holds a reference to a Trigger that has been triggered.
 
 * CustomPointer
-  * context ([Pointer](https://docs.google.com/document/d/1kD84ZW4cKyFMprHUVitEHuHJB3oWzFcwwUNRCKyManw/edit#heading=h.qmdow1e043xo))
+  * context ([Pointer](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#pointer))
   * Holds a reference to a Pointer and all of the data of the current interaction.
 
 * ChatCommand
@@ -88,7 +88,7 @@ This variables are present in every call:
     * E.g. writing “/clap”, in context object you will receive “clap”
 
 * OnActivator
-  * context ([ActivatorComponent](https://docs.google.com/document/d/1kD84ZW4cKyFMprHUVitEHuHJB3oWzFcwwUNRCKyManw/edit#heading=h.ikzrauv86dlp))
+  * context ([ActivatorComponent](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#activatorcomponent))
   * Holds a reference to a ActivatorComponent that has been triggered
 
 ## Switch & Lock
