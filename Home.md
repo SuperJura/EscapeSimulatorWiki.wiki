@@ -1,6 +1,6 @@
 Welcome to the Escape Simulator Room Editor Documentation wiki!
 
-![Room Editor](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/blob/main/pictures/roomEditor.jpg)
+![Room Editor](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/blob/main/pictures/logo.png)
 
 Topics:
 * [Custom Models](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Custom-Models)
