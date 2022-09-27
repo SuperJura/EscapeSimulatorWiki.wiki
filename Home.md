@@ -1,4 +1,4 @@
-Welcome to the Escape Simulator Room Editor Documentation wiki!
+Welcome to the Escape Simulator Documentation wiki!
 
 ![Room Editor](https://github.com/SuperJura/EscapeSimulatorWiki/blob/main/pictures/logo.png)
 
