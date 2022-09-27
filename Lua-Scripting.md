@@ -5,15 +5,15 @@ In the Escape Simulator's Room Editor, you can add dynamic behaviors to your roo
 In Room Editor, Scripting is exposed using a Logic element “Script”. When you place the object on the scene, you will have to attach a .lua script to it. In the Properties UI you can create a script if you don’t have one.
 When you have selected a script, you can click the folder icon to open it in a text editor.
 
-![Script Selector](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/blob/main/pictures/scriptObjectSelector.png)
-![Script Inspector](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/blob/main/pictures/scriptObjectInspector.png)
+![Script Selector](https://github.com/SuperJura/EscapeSimulatorWiki/blob/main/pictures/scriptObjectSelector.png)
+![Script Inspector](https://github.com/SuperJura/EscapeSimulatorWiki/blob/main/pictures/scriptObjectInspector.png)
 
 The object has the same attributes as any other, most importantly, visibility. While the Script object is visible, the code will run. The moment it turns invisible, the code stops executing. This allows more flexibility which code should run and when.
 
 # Script organization
 The code is written in a .lua file and has to have a specific organization. The game fires events when something happens and executes the whole lua file. Because of that, we have to catch specific events and execute the code for them.
 
-![lua Example](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/blob/main/pictures/luaExample.png)
+![lua Example](https://github.com/SuperJura/EscapeSimulatorWiki/blob/main/pictures/luaExample.png)
 
 In the code example, you can see the way the code is organized. When the game fires an event, callType holds the event ID. So we can check the callType and execute specific code for its type.
 
@@ -21,7 +21,7 @@ In the code example, you can see the way the code is organized. When the game fi
 ## Room object references
 To start scripting, you need references to the object in your room. To do that, simply name the variable that will hold the reference to the object. It will automatically be linked to every Script and you can use it in the code.
 
-![Script Variable Name](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/blob/main/pictures/scriptVariableName.png)
+![Script Variable Name](https://github.com/SuperJura/EscapeSimulatorWiki/blob/main/pictures/scriptVariableName.png)
 
 Here we can see a key with variable name “MainKey”.
 
@@ -31,7 +31,7 @@ You can create arrays of room objects. To do that, after the name, add {x} where
 ## Custom lua variables
 Sometimes you will have to define a variable in the code and use it throughout the playtime. To define such a variable, simply name the variable and set its value in the LuaCallType.Init chunk of code. Then you can use it in other places as well.
 
-![Custom variables](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/blob/main/pictures/customVariables.png)
+![Custom variables](https://github.com/SuperJura/EscapeSimulatorWiki/blob/main/pictures/customVariables.png)
 
 Here we can see a time variable that is incremented every time an “Arrow” switch is done. When the variable is 2, it activates another switch.
 
@@ -44,7 +44,7 @@ This variables are present in every call:
   * Time ([UnityEngine.Time](https://docs.unity3d.com/ScriptReference/Time.html))
   * Vector3 ([UnityEngine.Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html))
   * Vector2 ([UnityEngine.Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html))
-  * api ([LuaAPI](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#api-object))
+  * api ([LuaAPI](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting#api-object))
 * Init
   * Called once at the start of the level
 
@@ -58,27 +58,27 @@ This variables are present in every call:
   * Called when the object becomes invisible using Activator object
 
 * SwitchStarted
-  * context ([Switch](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#api-object))
+  * context ([Switch](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting#api-object))
   * Holds a reference to a Switch that has started.
 
 * SwitchDone
-  * context ([Switch](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#api-object))
+  * context ([Switch](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting#api-object))
   * Holds a reference to a Switch that has finished.
 
 * Unlock
-  * context ([Lock](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#lock))
+  * context ([Lock](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting#lock))
   * Holds a reference to a Lock that has been unlocked.
 
 * TriggerEnter
-  * context ([Trigger](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#trigger))
+  * context ([Trigger](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting#trigger))
   * Holds a reference to a Trigger that has been triggered.
 
 * TriggerExit
-  * context ([Trigger](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#trigger))
+  * context ([Trigger](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting#trigger))
   * Holds a reference to a Trigger that has been triggered.
 
 * CustomPointer
-  * context ([Pointer](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#pointer))
+  * context ([Pointer](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting#pointer))
   * Holds a reference to a Pointer and all of the data of the current interaction.
 
 * ChatCommand
@@ -88,7 +88,7 @@ This variables are present in every call:
     * E.g. writing “/clap”, in context object you will receive “clap”
 
 * OnActivator
-  * context ([ActivatorComponent](https://github.com/SuperJura/EscapeSimulatorRoomEditorDocumentation/wiki/Lua-Sctipting#activatorcomponent))
+  * context ([ActivatorComponent](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting#activatorcomponent))
   * Holds a reference to a ActivatorComponent that has been triggered
 
 ## Switch & Lock
