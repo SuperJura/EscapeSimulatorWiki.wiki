@@ -76,9 +76,9 @@ A backup file is created every time you press the play button to test the room w
 
 </details>
 
-<details><summary><h4>What is the 'id.bin' file?</h4></summary> 
+<details><summary><h4>What is the 'Id.bin' file?</h4></summary> 
 
-The 'id.bin' file is created when first publishing the room to the Steam workshop and it contains the ID of the Steam workshop item you published the room to. This file is not uploaded to the Steam workshop when publishing the room and only the publisher of the room should have access to it.
+The 'Id.bin' file is created when first publishing the room to the Steam workshop and it contains the ID of the Steam workshop item you published the room to. This file is not uploaded to the Steam workshop when publishing the room and only the publisher of the room should have access to it.
 
 ⚠️ **Important**: Deleting this file means you won't be able to update the workshop room.
 
