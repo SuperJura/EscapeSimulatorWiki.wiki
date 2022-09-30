@@ -21,7 +21,7 @@ If you're playing a multiplayer game and you run into some issues there are a co
 
 From the files, we can see what happened in both games and can recreate bugs. If you can’t upload the files due to size, compress them using '.zip' or something similar.
 
-<details open><summary> <h4>:file_folder: '.packets' files</h4> </summary>
+<details><summary> <h4>'.packets' files</h4> </summary>
 
 You need to upload **BOTH** '*.packets*' files for Host and Client on the channel. The files are stored after you end a multiplayer game and they need to have the same *GameVersion* and *LobbyID*. 
 The '.packets' files are stored in:
@@ -37,7 +37,7 @@ For example, if two players finish a room with *LobbyID* 'DD520' on *GameVersion
  - '11699_DD520_Host.packets' from the host computer
 
 </details>
-<details open><summary> <h4>:file_folder: 'Net.log' file</h4> </summary>
+<details><summary> <h4>'Net.log' file</h4> </summary>
 
 The 'Net.log' file is stored in:
 ```
