@@ -4,7 +4,7 @@ Welcome to the Escape Simulator Documentation wiki!
 
 Room Editor Topics:
 * [Custom Models](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Custom-Models)
-* [Lua Scripting](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting)
+* [Lua Scripting](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Scripting)
 
 Help:
 * [Troubleshooting](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Troubleshooting-&-FAQ)
