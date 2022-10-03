@@ -5,3 +5,7 @@ Welcome to the Escape Simulator Documentation wiki!
 Topics:
 * [Custom Models](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Custom-Models)
 * [Lua Scripting](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Lua-Sctipting)
+
+Help:
+* [Troubleshooting](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Troubleshooting-&-FAQ)
+* [Bug Reporting](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Bug-Reporting)
