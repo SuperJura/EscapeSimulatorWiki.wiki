@@ -1,5 +1,5 @@
 When reporting a bug, remember to:
-- First check the [troubleshooting page](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Troubleshooting)
+- First check the [troubleshooting page](https://github.com/SuperJura/EscapeSimulatorWiki/wiki/Troubleshooting-&-FAQ)
 - Explain what the issue is and what happened immediately before
 - Add the '*Player.log*' file to the bug report
 - If possible add a screenshot that shows the issue
